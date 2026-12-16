@@ -52,7 +52,7 @@ def command_vfs_save(arg):
                 entx=file_text.encode('utf-8')
                 item_copy["content"] = base64.b64encode(entx).decode('utf-8')
             export_data[path] = item_copy
-        with open(arg, "w", encoding="utf-8") as f:
+        with open(arg[0], "w", encoding="utf-8") as f:
             json.dump(vfs_data, f, indent=2, ensure_ascii=False)
         print(f"Successfully save into '{arg}'")
     except Exception as e:
