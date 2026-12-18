@@ -22,7 +22,7 @@ def load_vfs(json_path):
                         entx=encoded_text.encode('utf-8')
                         info["content"] = base64.b64decode(entx).decode('utf-8')
                     except Exception:
-						pass
+                        pass
         return True
     except json.JSONDecodeError:
         print("Loading error VFS: wrong format JSON.")
@@ -67,11 +67,11 @@ def command_ls(arg):
     return True
 
 def command_cd(arg):
-	if not arg:
-		print("[cd] Wrong arguments")
-	else:
-		print(f"[cd] Arguments: {arg}")
-	return True
+    if not arg:
+        print("[cd] Wrong arguments")
+    else:
+        print(f"[cd] Arguments: {arg}")
+    return True
 
 def commands(commnd,arg):
     if commnd == "exit":
